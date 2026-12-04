@@ -34,7 +34,6 @@
   },
   "resolutions": {
     "braces": "^3.0.3",
-    "engine.io": "6.6.12",
     "ws": "8.23.0"
   },
   "license": "MIT",
@@ -56,6 +55,6 @@
     "test:coverage": "c8 --reporter=text --reporter=lcov node dist/index.js",
     "test:release": "node tests/release-notes-test.mjs"
   },
-  "version": "1.7.3",
+  "version": "1.7.4",
   "packageManager": "yarn@1.22.22"
 }
