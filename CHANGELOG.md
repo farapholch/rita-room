@@ -1,3 +1,9 @@
+## [1.7.5](https://github.com/farapholch/rita-room/compare/v1.7.4...v1.7.5) (2026-12-04)
+
+### Bug Fixes
+
+* update engine.io and ws security patches ([89ab2b3](https://github.com/farapholch/rita-room/commit/89ab2b3b8f00b2006ef280b2224c97f6e4ef2b0f))
+
 ## [1.7.4](https://github.com/farapholch/rita-room/compare/v1.7.3...v1.7.4) (2026-12-04)
 
 ### Bug Fixes
