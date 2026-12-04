@@ -1,3 +1,9 @@
+## [1.7.4](https://github.com/farapholch/rita-room/compare/v1.7.3...v1.7.4) (2026-12-04)
+
+### Bug Fixes
+
+* update Alpine security packages ([7069713](https://github.com/farapholch/rita-room/commit/7069713e944c6b16baacdc67c98c60fea011db57))
+
 ## [1.7.3](https://github.com/farapholch/rita-room/compare/v1.7.2...v1.7.3) (2026-10-04)
 
 ### Bug Fixes
