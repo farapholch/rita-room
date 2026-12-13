@@ -24,7 +24,7 @@
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "cross-env": "10.1.0",
     "eslint": "10.16.0",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.2",
     "semantic-release": "^25.0.9",
